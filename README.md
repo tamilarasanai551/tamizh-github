@@ -1,5 +1,5 @@
 # tamizh-github
-# Deepak Amal Winstar J. — Personal Portfolio
+# Tamilarasan G — Personal Portfolio
 ### Interactive Dual-Identity Portfolio: Full Stack Developer × Video Editor & Videographer
 
 [![Angular](https://img.shields.io/badge/Angular-19-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
