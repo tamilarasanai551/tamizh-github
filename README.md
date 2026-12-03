@@ -12,11 +12,11 @@
 
 ## 🌟 Overview
 
-Welcome to the official repository of **Deepak Amal Winstar J.**'s personal portfolio. 
+Welcome to the official repository of **Tamilarasan g.**'s personal portfolio. 
 
-Deepak is a **Computer Science and Engineering student** at Sri Krishna College of Technology (SKCT), Coimbatore, Tamil Nadu (Batch 2024–2028), operating at the intersection of **cinematography & video editing** and **scalable full-stack engineering**.
+Tamilarasan is a **artificial intelligence & data science** at panimalar engineering College(pec), Chennai, Tamil Nadu (Batch 2023–2027), operating at the intersection of  **scalable full-stack engineering**.
 
-- **Portfolio Identity**: Dual Identity (Creative Video Editor & Full Stack Developer)
+- **Portfolio Identity**: Dual Identity (Full Stack Developer)
 - **Palette**: Editorial Red & Black (`#E50914` Crimson Red, `#080808` Dark, `#151515` Surface)
 - **Typography**: Dennis Sans / Neue Montreal
 - **Motion & Physics**: GSAP GreenSock, ScrollTrigger, Locomotive Smooth Scroll, Magnetic Hover Physics
@@ -81,17 +81,7 @@ Production artifacts will be generated in `dist/deepak-portfolio/browser`.
 ```bash
 npm run backup
 ```
-Generates a timestamped, compressed ZIP archive in `backups/`.
-
----
-
-## 📬 Connect with Deepak
-
-- **GitHub**: [@DeepakAmalWinstarJ](https://github.com/DeepakAmalWinstarJ)
-- **Instagram (Personal)**: [@deepakamalwinstarj](https://www.instagram.com/deepakamalwinstarj/)
-- **Instagram (Work)**: [@deepakamalwinstarj](https://www.instagram.com/deepakamalwinstarj/)
-- **Email**: [deepakamalwinstarj@gmail.com](mailto:deepakamalwinstarj@gmail.com)
-- **Phone / WhatsApp**: [+91 7667609090](https://wa.me/917667609090)
+Generates a timestamped, compressed ZIP archive in `backups/`.  
 
 ---
 
